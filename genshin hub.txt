@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genshin Hub - Your Ultimate Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>Genshin Hub</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Characters</a></li>
+                    <li><a href="#">Weapons</a></li>
+                    <li><a href="#">Artifacts</a></li>
+                    <li><a href="#">Interactive Map</a></li>
+                    <li><a href="#">Farming Routes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container main-content-area">
+        <main class="main-guides">
+            <h2>Welcome to Genshin Hub!</h2>
+            <p>Your one-stop source for comprehensive Genshin Impact guides, builds, and resources.</p>
+
+            <section class="guide-card-section">
+                <h3>Featured Guides</h3>
+                <div class="guide-cards">
+                    <article class="guide-card">
+                        <h4>Raiden Shogun Build Guide</h4>
+                        <p>Learn how to build the Electro Archon for maximum damage!</p>
+                        <a href="#" class="btn">Read More</a>
+                    </article>
+                    <article class="guide-card">
+                        <h4>Best Artifact Sets Explained</h4>
+                        <p>Deep dive into every artifact set and who should use them.</p>
+                        <a href="#" class="btn">Read More</a>
+                    </article>
+                    <article class="guide-card">
+                        <h4>Beginner's Handbook</h4>
+                        <p>Essential tips and tricks for new Travelers in Teyvat.</p>
+                        <a href="#" class="btn">Read More</a>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Popular Links</h3>
+            <ul>
+                <li><a href="#">Character Tier List</a></li>
+                <li><a href="#">Pity Tracker</a></li>
+                <li><a href="#">Weekly Bosses Guide</a></li>
+                <li><a href="#">Upcoming Banners</a></li>
+            </ul>
+
+            <h3>Latest News</h3>
+            <p>Version 4.5 details released! <a href="#">Read more.</a></p>
+        </aside>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2023 Genshin Hub. All rights reserved. Not affiliated with HoYoverse.</p>
+        </div>
+    </footer>
+</body>
+</html>
